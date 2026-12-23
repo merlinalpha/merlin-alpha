@@ -17,10 +17,10 @@ Official open-source Python client, Model Context Protocol (MCP) configuration, 
 
 ## 30-Second Quickstart (No API Key Required)
 
-Install locally from this repository (zero third-party runtime dependencies — Python 3.10+ stdlib only):
+Install directly from GitHub (zero third-party runtime dependencies — Python 3.10+ stdlib only):
 
 ```bash
-pip install -e .
+pip install "git+https://github.com/merlinalpha/merlin-alpha.git"
 ```
 
 Query audited public fundamentals, verbatim as-reported statements, official filings, and CSV exports immediately without an account:

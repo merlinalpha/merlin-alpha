@@ -46,6 +46,7 @@ duckdb = ["duckdb>=1.0"]
 
 [project.urls]
 Homepage = "https://merlinalpha.com"
+Repository = "https://github.com/merlinalpha/merlin-alpha"
 Documentation = "https://merlinalpha.com/docs/"
 Explorer = "https://merlinalpha.com/explore"
 X = "https://x.com/MerlinAlphaHQ"
