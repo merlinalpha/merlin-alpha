@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "merlin-alpha": {
+      "url": "https://app.merlinalpha.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MERLIN_KEY"
+      }
+    }
+  }
+}

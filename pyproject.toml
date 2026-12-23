@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merlin-alpha"
+version = "0.1.0"
+description = "Zero-dependency Python client for Merlin Alpha — standardized & verbatim as-reported global equity financials, official regulatory filings across 71 regulators, and 297K+ ETFs & global funds."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Merlin Alpha", email = "hello@merlinalpha.com"}
+]
+keywords = [
+  "financial-data",
+  "financial-statements",
+  "sec-edgar",
+  "esef",
+  "edinet",
+  "opendart",
+  "equities",
+  "etf",
+  "ucits",
+  "mcp",
+  "quantitative-finance",
+  "trading-agent",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=2.0"]
+duckdb = ["duckdb>=1.0"]
+
+[project.urls]
+Homepage = "https://merlinalpha.com"
+Documentation = "https://merlinalpha.com/docs/"
+Explorer = "https://merlinalpha.com/explore"
+X = "https://x.com/MerlinAlphaHQ"
+
+[tool.setuptools.packages.find]
+include = ["merlin_alpha*"]
