@@ -5,7 +5,7 @@
   </g>
   <text x="168" y="114" fill="#1D1F1C" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">MERLIN</text>
   <text x="328" y="114" fill="#666862" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="400" letter-spacing="-0.4">ALPHA</text>
-  <text x="169" y="150" fill="#3A3D38" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500">Global financial data, ready in seconds. Open the data. See the full picture.</text>
+  <text x="169" y="150" fill="#3A3D38" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500">Financial statements, regulatory filings & ETF holdings for 38,000 stocks.</text>
   <text x="1144" y="114" text-anchor="end" fill="#666862" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">~38,000 STOCKS · 1.1M FILINGS · 297K FUNDS</text>
   <text x="1144" y="144" text-anchor="end" fill="#467185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">merlinalpha.com</text>
 </svg>

@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/merlin-banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/merlin-banner-light.svg">
-  <img alt="Merlin Alpha — Global financial data, ready in seconds." src="./assets/merlin-banner-light.svg" width="100%">
+  <img alt="Merlin Alpha — Financial statements, regulatory filings & ETF holdings for 38,000 stocks." src="./assets/merlin-banner-light.svg" width="100%">
 </picture>
 
 # Merlin Alpha — Python Client, MCP Config & Examples
 
-**Global financial data, ready in seconds.** Open the data. See the full picture — Official zero-dependency Python client, Model Context Protocol (MCP) configuration, and runnable examples for **[Merlin Alpha](https://merlinalpha.com)**: original as-reported financial statements, 19 clean headline totals across **~38,000 global stocks**, **1,099,367 official filings** across 71 regulators, and **297,791 ETFs & global funds**.
+**Financial statements, regulatory filings & ETF holdings for 38,000 stocks.** Deep company statements with context, KPIs, and quantitative data straight from 71 national regulators. Official zero-dependency Python client, Model Context Protocol (MCP) configuration, and runnable examples for **[Merlin Alpha](https://merlinalpha.com)**: original as-reported financial statements, 19 clean headline totals across **~38,000 global stocks**, **1,099,367 official filings** across 71 regulators, and **297,791 ETFs & global funds**.
 
 [Public Explorer](https://merlinalpha.com/explore) · [Official Filings](https://merlinalpha.com/filings) · [ETFs & Funds](https://merlinalpha.com/funds) · [Documentation](https://merlinalpha.com/docs/) · [API Early Access](https://merlinalpha.com/#early-access) · [X (@MerlinAlphaHQ)](https://x.com/MerlinAlphaHQ)
 
