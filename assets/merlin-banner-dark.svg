@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <rect x="0.5" y="0.5" width="1199" height="219" fill="#131512" stroke="#262924"/>
+  <g transform="translate(56, 62) scale(0.185)">
+    <path fill="#FAF9F5" d="M78 244 188 133 276 225 238 264 188 213 78 323Z M229 300 340 187 445 296 445 375 340 266 229 377Z"/>
+  </g>
+  <text x="168" y="114" fill="#FAF9F5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">MERLIN</text>
+  <text x="328" y="114" fill="#8E9089" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="400" letter-spacing="-0.4">ALPHA</text>
+  <text x="169" y="150" fill="#CCC8BC" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500">Financial data, as filed. Global financial data, ready in seconds.</text>
+  <text x="1144" y="114" text-anchor="end" fill="#8E9089" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">~38,000 STOCKS · 1.1M FILINGS · 297K FUNDS</text>
+  <text x="1144" y="144" text-anchor="end" fill="#7FA4B5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">merlinalpha.com</text>
+</svg>

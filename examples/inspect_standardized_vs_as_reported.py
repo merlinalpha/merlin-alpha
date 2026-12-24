@@ -1,4 +1,4 @@
-"""Inspect BOTH Standardized & Verbatim As-Reported lines plus Official Regulatory Filings."""
+"""Inspect original As-Reported lines, 19 Headline Totals, and Official Regulatory Filings."""
 import os
 import sys
 from merlin_alpha import MerlinClient
@@ -16,13 +16,13 @@ def main() -> None:
         filings = bundle.get("filings", [])
 
     print(f"=== {fin.get('name', symbol)} ({fin.get('symbol', symbol)}) | {fin.get('country', '')} | {fin.get('currency', '')} ===")
-    print("\nStandardized Annual Statements:")
+    print("\nExtracted Headline Totals (Annual):")
     for row in (fin.get("annual") or [])[:4]:
         print(f"  FY{row.get('fy')}: Revenue={row.get('revenue')} | NetIncome={row.get('netIncome')} | OCF={row.get('ocf')}")
 
     as_rep = fin.get("asReported") or []
     if as_rep:
-        print("\nVerbatim As-Reported Lines (sample):")
+        print("\nAs-Reported Financial Lines (Original as Filed — sample):")
         for line in as_rep[:6]:
             print(f"  [{line.get('statement', '')}] {line.get('label', '')} ({line.get('tag', '')})")
 

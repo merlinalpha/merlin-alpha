@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "merlin-alpha"
-version = "0.1.0"
-description = "Zero-dependency Python client for Merlin Alpha — standardized & verbatim as-reported global equity financials, official regulatory filings across 71 regulators, and 297K+ ETFs & global funds."
+version = "0.2.0"
+description = "Financial data, as filed. Zero-dependency Python client for Merlin Alpha — ~38,000 global stocks (as-reported statements + 19 headline totals), 1.1M+ official filings across 71 regulators, and 297K+ ETFs & funds."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"

@@ -69,13 +69,13 @@ class MerlinClient:
         headers = {
             "Accept": "text/csv, text/markdown, text/plain" if expect_text else "application/json",
             "Accept-Encoding": "gzip",
-            "User-Agent": "merlin-alpha-python/0.1.0",
+            "User-Agent": "merlin-alpha-python/0.2.0",
         }
         if auth:
             if not self.api_key:
                 raise ValueError(
                     "An API key is required for Lakehouse v1 endpoints. "
-                    "Pass api_key=... or set MERLIN_KEY (request a key at https://app.merlinalpha.com/)."
+                    "Pass api_key=... or set MERLIN_KEY (join API early access at https://merlinalpha.com/#early-access)."
                 )
             headers["Authorization"] = f"Bearer {self.api_key}"
 
@@ -134,12 +134,12 @@ class MerlinClient:
         )
 
     def public_company(self, symbol: str) -> dict[str, Any]:
-        """Fetch standardized + verbatim as-reported financials, segments, KPIs & official filings."""
+        """Fetch 19 headline totals, original as-reported lines, segments, KPIs & official filings."""
         slug = quote(symbol.strip().upper(), safe=":")
         return self._request(f"{self.public_base_url}/api/public/company/{slug}")
 
     def public_company_csv(self, symbol: str) -> str:
-        """Download multi-year standardized financials as formula-safe CSV."""
+        """Download multi-year headline totals as formula-safe CSV."""
         slug = quote(symbol.strip().upper(), safe=":")
         return self._request(
             f"{self.public_base_url}/api/public/company/{slug}",
@@ -202,7 +202,7 @@ class MerlinClient:
         )
 
     def company_financials(self, symbol: str) -> dict[str, Any]:
-        """Fetch full multi-year standardized (68 lines) + verbatim as-reported statements & restatements."""
+        """Fetch full multi-year as-reported statements (as filed) + 19 headline totals & restatements."""
         slug = quote(symbol.strip().upper(), safe=":")
         return self._request(f"{self.v1_base_url}/company/{slug}/financials", auth=True)
 
